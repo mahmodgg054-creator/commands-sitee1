@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<title>MTA Commands Search</title>
+<style>
+body { font-family: Arial; padding: 20px; direction: rtl; }
+input { width: 100%; padding: 10px; font-size: 18px; margin-bottom: 20px; }
+.command { margin: 10px 0; padding: 10px; background: #f2f2f2; border-radius: 5px; }
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<h2>البحث في أوامر الأدمن MTA</h2>
+<input type="text" id="search" placeholder="اكتب اسم الأمر…" />
+<div id="commands">
+<div class="command"><b>makegeneric</b>: صنع سور</div>
+<div class="command"><b>goto</b>: انتقال</div>
+<div class="command"><b>gotoveh</b>: الانتقال لسيارة</div>
+<div class="command"><b>gethere</b>: سحب شخص</div>
+<div class="command"><b>getveh</b>: سحب سيارة</div>
+<div class="command"><b>sendto</b>: ارسال شخص لشخص</div>
+<div class="command"><b>snedveh</b>: إرسال سيارة إلى شخص</div>
+<div class="command"><b>enterveh</b>: جعل الشخص يركب سيارة</div>
+<div class="command"><b>fixveh</b>: تصليح سيارة</div>
+<div class="command"><b>adde</b>: صنع سهم</div>
+<div class="command"><b>dele</b>: حذف سهم</div>
+<div class="command"><b>nearbye</b>: معرفة ID السهم</div>
+<div class="command"><b>ann</b>: كتابة إعلان بالشريط العلوي</div>
+<div class="command"><b>gotoplace</b>: الانتقال لمكان</div>
+<div class="command"><b>Setjob</b>: إعطاء وظيفة</div>
+<div class="command"><b>fuleveh</b>: ملء السيارة بنزين</div>
+<div class="command"><b>Forceapp</b>: إعطاء فورس أب أو كيك</div>
+<div class="command"><b>ar</b>: قبول ريبورت</div>
+<div class="command"><b>cr</b>: إقفال ريبورت</div>
+<div class="command"><b>showfactions</b>: رؤية الفاكشنات</div>
+<div class="command"><b>freeze</b>: تجميد لاعب</div>
+<div class="command"><b>unfreeze</b>: فك التجميد</div>
+<div class="command"><b>moveshop</b>: نقل شوب</div>
+<div class="command"><b>aheal</b>: تعبئة دم</div>
+<div class="command"><b>flip</b>: قلب سيارة</div>
+<div class="command"><b>unflip</b>: إلغاء قلب سيارة</div>
+<div class="command"><b>checkveh</b>: رؤية معلومات سيارة</div>
+<div class="command"><b>respawnveh</b>: رسبنة سيارة معينة</div>
+<div class="command"><b>sell</b>: إعطاء أملاك لشخص</div>
+<div class="command"><b>nearbyitems</b>: رؤية الأشياء القريبة</div>
+<div class="command"><b>items</b>: قائمة الغش</div>
+<div class="command"><b>supervise</b>: تصبح نص مخفي</div>
+<div class="command"><b>sduty / gduty</b>: تشغيل/إطفاء شارة الأدمن</div>
+<div class="command"><b>monitor</b>: رؤية جميع الفورس أب</div>
+<div class="command"><b>gmlounge</b>: الذهاب لغرفة الاجتماعات</div>
+<div class="command"><b>fixnearbye</b>: إصلاح سهم مخفي</div>
+<div class="command"><b>findalts</b>: معرفة أحدثيات مكانك</div>
+<div class="command"><b>check</b>: رؤية معلومات شخص</div>
+<div class="command"><b>changename</b>: تغيير اسم لاعب</div>
+<div class="command"><b>vehlib</b>: رؤية السيارات</div>
+<div class="command"><b>togg</b>: إقفال/فتح شات السبورت</div>
+<div class="command"><b>/g</b>: التحدث بشات السبورت</div>
+<div class="command"><b>gates</b>: فتح لوحة الأبواب</div>
+<div class="command"><b>Makeveh</b>: صنع سيارة</div>
+<div class="command"><b>delveh</b>: حذف سيارة</div>
+<div class="command"><b>togooc</b>: فتح/قفل الشات العام</div>
+<div class="command"><b>occ</b>: الكتابة في الشات العام</div>
+<div class="command"><b>pmute</b>: إعطاء ميوت في OOC</div>
+<div class="command"><b>sw</b>: تغيير الطقس</div>
+<div class="command"><b>stogooc</b>: كتابة في OOC مع ظهور الاسم</div>
+<div class="command"><b>setlanguage</b>: إعطاء لغة</div>
+<div class="command"><b>dellanguage</b>: حذف لغة</div>
+<div class="command"><b>adminduty</b>: شارة الأدمن</div>
+<div class="command"><b>bigears</b>: رؤية الشات الخاص</div>
+<div class="command"><b>bigearsf</b>: رؤية شات فاكشن</div>
+<div class="command"><b>ho</b>: رسالة عالم بدون اسم</div>
+<div class="command"><b>setintfaction</b>: جعل بيت لفاكشن</div>
+<div class="command"><b>delfaction</b>: حذف فاكشن</div>
+<div class="command"><b>dutyadmin</b>: تصليح فاكشن</div>
+<div class="command"><b>makefaction</b>: صنع فاكشن</div>
+<div class="command"><b>renamefaction</b>: تغيير اسم الفاكشن</div>
+<div class="command"><b>respawnfaction</b>: رسبنة سيارات الفاكشن</div>
+<div class="command"><b>rf</b>: صنع/حذف راديو فاكشن</div>
+<div class="command"><b>setfaction</b>: دخول فاكشن كلاعب</div>
+<div class="command"><b>setfactionleader</b>: دخول ليدر</div>
+<div class="command"><b>setfactionrank</b>: رفع رتبة لاعب</div>
+<div class="command"><b>addramp</b>: صنع مصعد سيارة</div>
+<div class="command"><b>delramp</b>: حذف مصعد سيارة</div>
+<div class="command"><b>nearbyramps</b>: معرفة ID المصعد</div>
+<div class="command"><b>addupgrade</b>: ترقية سيارة</div>
+<div class="command"><b>apark</b>: بارك لمركبة</div>
+<div class="command"><b>blowveh</b>: تفجير سيارة</div>
+<div class="command"><b>changelock</b>: تغيير قفل السيارة</div>
+<div class="command"><b>delnearbyvehs</b>: حذف سيارات قريبة</div>
+<div class="command"><b>delthisveh</b>: حذف سيارة مؤقتًا</div>
+<div class="command"><b>delupgrade</b>: إزالة إضافات السيارة</div>
+<div class="command"><b>fixvehs</b>: تصليح جميع السيارات</div>
+<div class="command"><b>getcolor</b>: معرفة ألوان السيارة</div>
+<div class="command"><b>getkey</b>: الحصول على مفتاح السيارة</div>
+<div class="command"><b>getvehweight</b>: مواصفات السيارة</div>
+<div class="command"><b>makecivveh</b>: صنع سيارة وظيفية</div>
+<div class="command"><b>nearbyvehicles</b>: سيارات قريبة</div>
+<div class="command"><b>removeveh</b>: إزالة سيارة نهائيًا</div>
+<div class="command"><b>respawnall</b>: رسبنة جميع السيارات</div>
+<div class="command"><b>respawnciv</b>: رسبنة سيارات الوظائف</div>
+<div class="command"><b>respawndistrict</b>: رسبنة سيارات منطقة</div>
+<div class="command"><b>respawntrucks</b>: رسبنة شاحنات تسليم</div>
+<div class="command"><b>setcarhp</b>: تعديل صحة السيارة</div>
+<div class="command"><b>setcolor</b>: تعديل ألوان السيارة</div>
+<div class="command"><b>setdamageproof</b>: جعل السيارة ضد الضرر</div>
+<div class="command"><b>settrackingloc</b>: تحديد مكان جهاز التتبع</div>
+<div class="command"><b>setvehfaction</b>: سيارة لفاكشن</div>
+<div class="command"><b>setvehplate</b>: تغيير لوحة السيارة</div>
+<div class="command"><b>setvehtint</b>: تعديل تينت السيارة</div>
+<div class="command"><b>srd</b>: إيقاف أجهزة الراديو</div>
+<div class="command"><b>veh</b>: صنع سيارة مؤقتة</div>
+<div class="command"><b>addint</b>: صنع بيت</div>
+<div class="command"><b>delint</b>: حذف بيت</div>
+<div class="command"><b>delshop</b>: حذف شوب</div>
+<div class="command"><b>makeshop</b>: صنع شوب</div>
+<div class="command"><b>delthisint</b>: حذف داخلية بيت</div>
+<div class="command"><b>getintid</b>: معرفة ID الداخلية</div>
+<div class="command"><b>getintprice</b>: معرفة سعر البيت</div>
+<div class="command"><b>getinttype</b>: معرفة نوع البيت</div>
+<div class="command"><b>gotogate</b>: الانتقال لبوابة</div>
+<div class="command"><b>gotohouse</b>: الانتقال لبيت</div>
+<div class="command"><b>gotoint</b>: دخول بيت</div>
+<div class="command"><b>gotointi</b>: نقل مباشر داخل البيت</div>
+<div class="command"><b>interiors</b>: رؤية البيوت</div>
+<div class="command"><b>nearbyints</b>: معرفة ID البيوت</div>
+<div class="command"><b>nearbyshops</b>: معرفة ID الشوب</div>
+<div class="command"><b>reloadint</b>: رسترت داخلية</div>
+<div class="command"><b>reloadshop</b>: رسترت شوب</div>
+<div class="command"><b>removeint</b>: حذف داخلية نهائيًا</div>
+<div class="command"><b>removeshop</b>: حذف شوب نهائيًا</div>
+<div class="command"><b>renameshop</b>: تغيير اسم شوب</div>
+<div class="command"><b>restoreint</b>: استعادة داخلية</div>
+<div class="command"><b>setint</b>: تغيير الداخلية</div>
+<div class="command"><b>setintentrance</b>: نقل سهم البيت</div>
+<div class="command"><b>setintexit</b>: تغيير خروج البيت</div>
+<div class="command"><b>setintid</b>: تغيير ID الداخلية</div>
+</div>
+<script>
+document.getElementById("search").addEventListener("keyup", function() {
+  const val = this.value.toLowerCase();
+  document.querySelectorAll(".command").forEach(cmd => {
+    const text = cmd.textContent.toLowerCase();
+    cmd.classList.toggle("hidden", !text.includes(val));
+  });
+});
+</script>
+</body>
+</html>
